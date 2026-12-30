@@ -28,6 +28,10 @@ Here is my [<u>CV</u>](./CV/CV260414.pdf).
 My research interests lie in Representation Theory of real and p-adic Lie groups, as well as its connection to the (classical and relative) Langlands program. 
 
 ### Preprints
+- Generalized linear periods and theta correspondence
+- (With Kaidi Wu) Archimedean homological theta lifting for Type II dual pairs
+- (With Kaidi Wu) Multiplicity one property for archimedean theta correspondence           
+  Submitted. [<u>arXiv:2609.26630</u>](https://arxiv.org/abs/2609.26630)
 - (With Hang Xue) Casselman-Wallach property for homological theta lifting         
   Submitted. [<u>arXiv:2601.14832</u>](https://arxiv.org/abs/2601.14832) ([<u>pdf</u>](./Homological_Theta_CW260121.pdf))
 - On the existence of twisted Shalika periods: the Archimedean case           
