@@ -29,7 +29,7 @@ My research interests lie in Representation Theory of real and p-adic Lie groups
 
 ### Preprints
 - Generalized linear periods and theta correspondence
-- (With Kaidi Wu) Archimedean homological theta lifting for Type II dual pairs
+- (With Kaidi Wu) Archimedean homological theta lifting for Type II dual pairs ([<u>pdf</u>](./TypeII_GL_Theta261230.pdf))
 - (With Kaidi Wu) Multiplicity one property for archimedean theta correspondence           
   Submitted. [<u>arXiv:2609.26630</u>](https://arxiv.org/abs/2609.26630)
 - (With Hang Xue) Casselman-Wallach property for homological theta lifting         
